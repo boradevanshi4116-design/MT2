@@ -1,0 +1,59 @@
+body {
+    background-color: #7ba9ee;
+    font-family: Arial;
+    color: #12406b;
+    margin: 20px;
+}
+
+.main {
+    background-color: white;
+    border: 2px solid #052647;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90%;
+    margin: auto;
+}
+
+h2 {
+    background-color: #1b4b83;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+p {
+    font-size: 12px;
+}
+
+.form {
+    background-color: #f7faff;
+    border: 2px solid #d5e1ed;
+    border-radius: 10px;
+    width: 65%;
+    padding: 15px;
+    margin: auto;
+}
+
+h3 {
+    color: #173653;
+}
+
+input, select, textarea {
+    border: 1px solid gray;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+input[type="submit"] {
+    background-color: #2378c5;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+}
+
+input[type="reset"] {
+    background-color: gray;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+}
